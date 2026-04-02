@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finance Dashboard Backend
 
 A RESTful backend API for a finance dashboard system with role-based access control, built with Node.js + Express and in-memory data storage.
@@ -338,3 +339,9 @@ finance-backend/
 ├── package.json
 ├── server.js
 └── README.md
+=======
+# finance-backend
+Finance Dashboard Backend with Role-Based Access Control
+>>>>>>> cca8de1f7688ab88f3a0e73d55fd81e7b6deb5ff
+#   f i n a n c e - b a c k e n d  
+ 
